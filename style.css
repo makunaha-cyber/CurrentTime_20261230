@@ -27,7 +27,7 @@ body {
     font-size: 18vw;
     line-height: 1.2;
     /* １行分の高さ（Wordでいうと「行間」と同じ。） */
-    padding-bottom: 48px;
+    padding-bottom: 44px;
   }
 
   #hiduke {
