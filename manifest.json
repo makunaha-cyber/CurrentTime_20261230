@@ -1,8 +1,8 @@
 {
   "name": "tokei",
-  "short_name": "tokei",
-  "background_color": "#ffffff",
-  "theme_color": "#5493ff",
+  "short_name": "現在時刻",
+  "background_color": "#1D4866",
+  "theme_color": "#1D4866",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
